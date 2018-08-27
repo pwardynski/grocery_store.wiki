@@ -6,4 +6,5 @@ DOCKER:
 "**docker run -it -d mongo**" - run a MongoDB container
 * **–it** option is used to run the container in interactive mode
 * **–d** option is used to run the container as a daemon process
+
 "**docker ps**" - to see the running containers
