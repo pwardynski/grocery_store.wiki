@@ -1,9 +1,13 @@
 MONGODB
 
-**use DATABASE_NAME** - Basic syntax of use DATABASE statement /endl
+**use DATABASE_NAME** - Basic syntax of use DATABASE statement
+
 **db** - To check your currently selected database
+
 **show dbs** - If you want to check your databases list
+
 **db.movie.insert({"name":"tutorials point"})** - example of insert a document into db
+
 **db.dropDatabase()** - to delete a db
 
 **db.createCollection("mycollection")** - To create collection
