@@ -27,5 +27,6 @@ COLLECTIONS:
 
 
 INSERT/SAVE
+
 **db.COLLECTION_NAME.insert(document)**
 **db.COLLECTION_NAME.save(document)** - to insert data into MongoDB collection
