@@ -14,3 +14,7 @@ DOCKER:
 **docker exec -it mongodb bash** - run commend inside of the container, in this case bash
 
 if u have bash in container, just type **mongo** to run the database client
+
+**docker kill name_of_container** - to kill the procesing container
+
+**docker rm name_of_container** - to remove created container
