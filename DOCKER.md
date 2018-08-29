@@ -2,12 +2,16 @@ STARTING MONGO DATABASE
 
 **docker run -d -p 27017:27017 --name mongodb mongo** - to run a container as a deamon and expose port to 27017 to the localhost wihout sample data
 
+**docker exec -it mongodb_sample bash** - to go into bash
+
 WITH SAMPLE DATA
 
-**docker build -t mongodb_sample .** - to build an image, and then
+**docker build -t mongo_sample .** - to build an image, and then
 
 
-**docker run -d -p 27017:27017 --name mongodb_sample mongodb_sample** - to run new container using Dockerfile rulez
+**docker run -d -t -p 27017:27017 --name mongodb_sample mongo_sample** - to run new container using Dockerfile rulez
+
+**docker exec -it mongodb_sample bash** - to go into bash
 
 USEFUL COMMANDS
 
