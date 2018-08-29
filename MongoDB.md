@@ -55,3 +55,16 @@ DELETE
 **db.COLLECTION_NAME.remove(DELLETION_CRITTERIA)** - to delete a document from the collection, for example:
 **db.mycol.remove({'title':'MongoDB Overview'})**
 
+PROJECTION
+
+**db.COLLECTION_NAME.find({},{KEY:1})** - to project only key values from collecrion, for example **db.mycol.find({},{"title":1,_id:0})**
+
+LIMIT
+
+**db.COLLECTION_NAME.find().limit(NUMBER)** - to display only limited number of documents in collection, for example: **db.mycol.find({},{"title":1,_id:0}).limit(2)**
+
+SKIP
+
+**db.COLLECTION_NAME.find().limit(NUMBER).skip(NUMBER)** - to skup a number of displayed documents using limit, for example: **db.mycol.find({},{"title":1,_id:0}).limit(1).skip(1)**
+
+
