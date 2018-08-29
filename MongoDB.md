@@ -67,4 +67,8 @@ SKIP
 
 **db.COLLECTION_NAME.find().limit(NUMBER).skip(NUMBER)** - to skup a number of displayed documents using limit, for example: **db.mycol.find({},{"title":1,_id:0}).limit(1).skip(1)**
 
+SORT
+
+**db.COLLECTION_NAME.find().sort({KEY:1})** - to display key value from documents in order. Using 1 - ascending, using -1 - descending  order. For example: **db.mycol.find({},{"title":1,_id:0}).sort({"title":-1})**
+
 
