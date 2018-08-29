@@ -46,4 +46,12 @@ UPDATE/SAVE
 **db.COLLECTION_NAME.update(SELECTION_CRITERIA, UPDATED_DATA)** - to update the document, for example:
 **db.mycol.update({'title':'mdb'},{$set:{'title':'ndb'}})**
 
-**db.mycol.update({'title':'MongoDB Overview'},{$set:{'title':'New MongoDB Tutorial'}},{multi:true})** - to update multiple documents
+**db.mycol.update({'title':'mdb'},{$set:{'title':'ndb'}},{multi:true})** - to update multiple documents
+
+**db.COLLECTION_NAME.save({_id:ObjectId(),NEW_DATA})** - To replace the existing document with the new document
+
+DELETE
+
+**db.COLLECTION_NAME.remove(DELLETION_CRITTERIA)** - to delete a document from the collection, for example:
+**db.mycol.remove({'title':'MongoDB Overview'})**
+
