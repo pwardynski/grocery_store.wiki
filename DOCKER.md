@@ -1,6 +1,9 @@
-Welcome to the grocery_store wiki!
+STARTING MONGO DATABASE
 
-DOCKER:
+**docker run -d -p 27017:27017 --name mongodb mongo** - to run a container as a deamon and expose port to 27017 to the localhost
+
+
+USEFUL COMMANDS
 
 **docker pull mongo** - to download the latest Mongo image from Docker Hub
 **docker run -d --name name_of_container mongo** - run a MongoDB container
