@@ -1,5 +1,3 @@
-MONGODB
-
 DATABASE:
 
 **use DATABASE_NAME** - Basic syntax of use DATABASE statement
@@ -30,3 +28,15 @@ INSERT/SAVE
 
 **db.COLLECTION_NAME.insert(document)**
 **db.COLLECTION_NAME.save(document)** - to insert data into MongoDB collection
+
+QUERY
+
+**db.COLLECTION_NAME.find()** - To query data from MongoDB collection
+
+**db.mycol.find().pretty()** - To query data from MongoDB collection in formated way
+
+**db.mycol.find({$and:[{"field_name":"field_value"},{"field_name": "field_value"}]}).pretty()** - to query with AND
+
+**db.mycol.find({$or:[{"field_name":"field_value"},{"field_name": "field_value"}]}).pretty()** - to query with OR
+
+**db.mycol.find({"likes": {$gt:10}, $or: [{"by": "tutorials point"}, {"title": "MongoDB Overview"}]}).pretty()** - 'where likes>10 AND (by = 'tutorials point' OR title = 'MongoDB Overview')'
