@@ -9,7 +9,7 @@ WITH SAMPLE DATA
 **docker build -t mongo_sample .** - to build an image, and then
 
 
-**docker run -d -t -p 27017:27017 --name mongodb_sample mongo_sample** - to run new container using Dockerfile rulez
+`docker run -d -t -p 27017:27017 --name mongodb_sample mongo_sample` - to run new container using Dockerfile rulez
 
 **docker exec -it mongodb_sample bash** - to go into bash
 
